@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchAlgorithms", "SearchAlgorithms\SearchAlgorithms.csproj", "{7DBFD2D7-3C95-4E31-B337-A78D5E75CDFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DBFD2D7-3C95-4E31-B337-A78D5E75CDFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DBFD2D7-3C95-4E31-B337-A78D5E75CDFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DBFD2D7-3C95-4E31-B337-A78D5E75CDFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DBFD2D7-3C95-4E31-B337-A78D5E75CDFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AB6B6193-162C-4D28-90B1-08DC206F6306}
+	EndGlobalSection
+EndGlobal
